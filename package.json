@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "name": "mulberry-v2",
+  "version": "0.1.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "dev": "devvit playtest",
+    "login": "devvit login",
+    "upload": "devvit upload",
+    "publish": "devvit publish",
+    "type-check": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "dependencies": {
+    "@devvit/public-api": "latest"
+  },
+  "devDependencies": {
+    "devvit": "latest",
+    "typescript": "^5.0.0"
+  }
+}

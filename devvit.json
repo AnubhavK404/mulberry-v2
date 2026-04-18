@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "mulberry-v2",
+  "blocks": {
+    "entry": "src/main.tsx"
+  },
+  "scheduler": {
+    "tasks": {
+      "leaderboard_reset": {
+        "endpoint": "/internal/jobs/leaderboard_reset"
+      }
+    }
+  },
+  "permissions": {
+    "reddit": true,
+    "redis": true,
+    "http": {
+      "enable": true,
+      "domains": ["opentdb.com"]
+    }
+  }
+}
